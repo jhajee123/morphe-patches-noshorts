@@ -1,3 +1,9 @@
+## 1.0.0 (2026-12-27)
+
+### ✨ New Features
+
+* Morphe patches v2.8.0 with YouTube Shorts hard-blocked everywhere ([c53816e](https://github.com/jhajee123/morphe-patches-noshorts/commit/c53816eeb00a40a39a209c1adb4c3f4b6c67f68c))
+
 ## [2.8.0](https://github.com/MorpheApp/morphe-patches/compare/v2.7.0...v2.8.0) (2026-12-25)
 
 ### ✨ New Features
