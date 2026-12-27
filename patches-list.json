@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "2.8.0",
+  "version": "1.0.0",
   "patches": [
     {
       "name": "A-B loop",
@@ -8761,7 +8761,7 @@
           "description": "Permanently hides the shortcut to open Shorts when long pressing the app icon in your launcher.",
           "required": false,
           "type": "kotlin.Boolean",
-          "default": false,
+          "default": true,
           "values": null
         },
         {
@@ -8770,7 +8770,7 @@
           "description": "Permanently hides the launcher widget Shorts button.",
           "required": false,
           "type": "kotlin.Boolean",
-          "default": false,
+          "default": true,
           "values": null
         }
       ]
